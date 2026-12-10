@@ -118,4 +118,3 @@ if(CONFIG_BUILD_OUTPUT_ADJUST_LMA)
     )
 endif()
 ```
-
