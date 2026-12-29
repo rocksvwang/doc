@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"f6d35ec5b8c6c59f","type":"text","text":"运输角速度","x":-372,"y":-241,"width":250,"height":60},
+		{"id":"cdd6798a34ae0bf4","type":"file","file":"FC/Pasted image 20261229111117.png","x":0,"y":-393,"width":400,"height":300},
+		{"id":"c25df33408a302b6","type":"file","file":"FC/Pasted image 20261229111346.png","x":0,"y":0,"width":400,"height":279},
+		{"id":"b00ae18a05dc128a","type":"file","file":"FC/Pasted image 20261229111433.png","x":0,"y":320,"width":400,"height":171}
+	],
+	"edges":[
+		{"id":"604d4f66a167f822","fromNode":"f6d35ec5b8c6c59f","fromSide":"right","toNode":"cdd6798a34ae0bf4","toSide":"left"},
+		{"id":"f0f92ef83758d7ea","fromNode":"f6d35ec5b8c6c59f","fromSide":"right","toNode":"c25df33408a302b6","toSide":"left"},
+		{"id":"a57d214b4c0fe35c","fromNode":"f6d35ec5b8c6c59f","fromSide":"right","toNode":"b00ae18a05dc128a","toSide":"left"}
+	]
+}
